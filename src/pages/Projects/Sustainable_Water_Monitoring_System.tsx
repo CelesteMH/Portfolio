@@ -211,13 +211,7 @@ export default function Sustainable_Water_Monitoring_System() {
           className="rounded mb-8"
           style={{ maxWidth: '100%' }}
         />
- 
-        <img
-          src="/water-monitoring/figure4.png"
-          alt="Figure 4"
-          className="rounded mb-8"
-          style={{ maxWidth: '100%' }}
-        />
+
         
         <h2
           className="text-2xl font-bold mt-10 mb-3"
