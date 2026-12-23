@@ -33,6 +33,7 @@ const About = () => {
     'Barista',
     'Teaching Assistant',
     'Engineering Student',
+    'SHPEtina',
     'Private Tutor',
   ];
 
