@@ -33,6 +33,33 @@ export default function Reusable_Concrete_and_COB_Mold() {
           Reusable Concrete and COB Molds
         </h1>
 
+
+        <h2
+          className="text-2xl font-bold mb-3"
+          style={{ color: headingColor }}
+        >
+          Technical Skills
+        </h2>
+
+        <div className="flex flex-wrap gap-2 mb-8">
+          {[
+            'CAD Modeling',
+            'Experimental Prototyping',
+            '3D Printing',
+            'Materials Engineering',
+            'Sustainable Design',
+          ].map((skill) => (
+            <span
+              key={skill}
+              className="px-3 py-1 rounded-full border text-sm"
+              style={{ borderColor: headingColor }}
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+
+
         <h2 className="text-2xl font-bold mb-3" style={{ color: headingColor }}>Abstract</h2>
         <p className="mb-8 leading-relaxed">
         This project looks at the development of reusable concrete and cob molds for specimen fabrication. Existing molds are single use, create unnecessary waste, and can be challenging to remove. With the current mold, pressurized air is often used for removal, if the pressurized air is unable to remove the concrete specimen, the whole mold would need to be cut open. Likewise, with cob, the mold would be needed to be cut open every time. There were many approaches that we took in this project, push-up molds, 3D molds, wood and cardboard molds. Testing focused on ease of removal, functionality, how water tight molds were based on need of the specimen, and if the molds could be reused again. Results showed that the reusable molds have high potential as alternatives to regular single use molds. However, there needs to be more tests done to show that the molds along with liners could be used long term.
