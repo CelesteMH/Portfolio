@@ -63,7 +63,7 @@ export default function Reusable_Concrete_and_COB_Mold() {
         <ul className="list-disc pl-6">
           <li>
             <a
-              href="/single-photon/Reusable_Concrete_and_COB_Molds.pdf"
+              href="/Concrete-molds/Reusable_Concrete_and_COB_Molds.pdf"
               target="_blank"
               rel="noreferrer"
               className="underline"
